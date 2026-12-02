@@ -25,4 +25,4 @@ flatpak remote-add --user --if-not-exists freesmlauncher https://flatpak.freesml
 flatpak install --user freesmlauncher org.freesmlauncher.FreesmLauncher
 
 # Avisa de la existencia de mis apps en AppImage
-echo "No olvides instalar las apps : Osu! desde AppImage"
+echo "No olvides instalar Osu! desde AppImage"
